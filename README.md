@@ -49,80 +49,71 @@
 
 <br/>
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%">
-
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
-  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
-  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
-</svg>
-
-<br/>
-
-<img
-  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
-  alt="Smartly Labs Certificate"
-  width="95%"
-/>
-
-**𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
-
-</td>
-<td align="center" valign="top" width="50%">
-
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
-  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
-  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
-</svg>
-
-<br/>
-
-<img
-  src="./GSSoC-2026-Certificate_page-0001.jpg"
-  alt="GSSoC 2026 Certificate"
-  width="95%"
-/>
-
-**𝑮𝑺𝑺𝒐𝑪 2026 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
-
-
-</tr>
-</table>
-
-</div>
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%">
+<td align="center" width="50%" valign="top">
 
-</td>
-<td align="center" valign="top" width="50%">
-
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
-  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
-  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
-</svg>
+<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
+     alt="Smartly Labs Top 50 AI Track Contributor Certificate"
+     width="95%"/>
 
 <br/>
 
-<img
-  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
-  alt="GSSoC 2026 Certificate"
-  width="95%"
-/>
+**𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
 
-**Letter Of Recommendation(LOR)**
+</td>
 
+<td align="center" width="50%" valign="top">
 
+<img src="./GSSoC-2026-Certificate_page-0001.jpg"
+     alt="GirlScript Summer of Code 2026 Certificate"
+     width="95%"/>
+
+<br/>
+
+**𝑮𝒊𝒓𝒍𝑺𝒄𝒓𝒊𝒑𝒕 𝑺𝒖𝒎𝒎𝒆𝒓 𝒐𝒇 𝑪𝒐𝒅𝒆 — 𝟐𝟎𝟐𝟔**
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%" valign="top">
+
+<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
+     alt="GSSoC 2026 Letter of Recognition"
+     width="95%"/>
+
+<br/>
+
+**𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏**
+
+</td>
+
+<td align="center" width="50%" valign="top">
+
+<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
+
+<a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
+  <img src="https://img.shields.io/badge/Verify_Certificate-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verify GSSoC Certificate"/>
+</a>
+
+<br/><br/>
+
+**𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌**
+
+**𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
+
+*Among 48K+ participants*
+
+</td>
 </tr>
 </table>
 
 </div>
+
 
 
 <br/>
