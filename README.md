@@ -161,8 +161,8 @@
 <br/>
 
 ---
-<h2 align="center">𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜</h2>
----
+<h1 align="center">𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜</h1>
+
 <p align="center">
   <img src="tech-stack.svg" alt="Tech stack" width="100%" />
 </p>
