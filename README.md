@@ -48,6 +48,7 @@
 
 <br/>
 
+
 <div align="center">
 
 <h2>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕𝒔 & 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔 ✦</h2>
@@ -56,79 +57,53 @@
 
 <table>
 <tr>
-
-<!-- LEFT COLUMN: TWO CERTIFICATES -->
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center" style="border: 2px solid #C77B9B; padding: 10px;">
-
-<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
-     alt="Smartly Labs Top 50 AI Track Contributor Certificate"
-     width="100%"/>
-
-<br/>
 
 **𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
 
-</td>
-</tr>
-
-<tr>
-<td align="center" style="border: 2px solid #C77B9B; padding: 10px;">
-
-<img src="./GSSoC-2026-Certificate_page-0001.jpg"
-     alt="GirlScript Summer of Code 2026 Certificate"
-     width="100%"/>
-
 <br/>
+
+<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
+     alt="Smartly Labs Top 50 AI Track Contributor Certificate"
+     width="95%"/>
+
+<br/><br/>
 
 **𝑮𝒊𝒓𝒍𝑺𝒄𝒓𝒊𝒑𝒕 𝑺𝒖𝒎𝒎𝒆𝒓 𝒐𝒇 𝑪𝒐𝒅𝒆 — 𝟐𝟎𝟐𝟔**
 
-</td>
-</tr>
-</table>
-
-</td>
-
-<!-- RIGHT COLUMN: LETTER + VERIFICATION -->
-<td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center" style="border: 2px solid #C77B9B; padding: 10px;">
-
-<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
-     alt="GSSoC 2026 Letter of Recognition"
-     width="100%"/>
-
 <br/>
+
+<img src="./GSSoC-2026-Certificate_page-0001.jpg"
+     alt="GirlScript Summer of Code 2026 Certificate"
+     width="95%"/>
+
+</td>
+
+<td align="center" width="50%" valign="top">
 
 **𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏**
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td align="center" style="border: 2px solid #C77B9B; padding: 15px;">
+<img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
+     alt="GSSoC 2026 Letter of Recognition"
+     width="95%"/>
 
-<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
+<br/><br/><br/>
+
+<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏 ✦</h3>
 
 <a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
-  <img src="https://img.shields.io/badge/VERIFY_CERTIFICATE-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white"
-       alt="Verify GSSoC Certificate"/>
+<img src="https://img.shields.io/badge/VERIFY_CERTIFICATE-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white"
+     alt="Verify GSSoC Certificate"/>
 </a>
 
 </td>
 </tr>
 </table>
 
-</td>
-</tr>
-</table>
-
 </div>
+
 
 <br/>
 
