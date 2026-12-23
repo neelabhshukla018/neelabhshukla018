@@ -63,7 +63,7 @@
 <br/>
 
 <img
-  src="./smartly-labs-certificate_page-0001.jpg"
+  src="./gssoc.png"
   alt="Smartly Labs Certificate"
   width="95%"
 />
