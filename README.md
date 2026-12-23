@@ -161,56 +161,61 @@
 ---
 
 
-<h2 align="center">𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜</h2>
+<h2 align="center">✦ 𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜 ✦</h2>
 
 <h3>𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,ts,c&theme=dark" />
-</p>
+<marquee direction="right" scrollamount="5">
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,c&theme=dark" />
+</marquee>
 
 <h3>𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅</h3>
 
-<p>
+<marquee direction="right" scrollamount="5">
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" />
-</p>
+</marquee>
 
-<h3>𝑩𝒂𝒄𝒌𝒆𝒏𝒅</h3>
+<h3>𝑩𝒂𝒄𝒌𝒆𝒏𝒅 & 𝑨𝑷𝑰𝒔</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+<marquee direction="right" scrollamount="5">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+<img src="https://img.shields.io/badge/REST_API-111827?style=flat-square" />
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
 <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/REST%20API-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-</p>
+</marquee>
 
 <h3>𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆 & 𝑶𝑹𝑴</h3>
 
-<p>
+<marquee direction="right" scrollamount="5">
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" />
-<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
-</p>
+</marquee>
+
+<h3>𝑨𝑰 & 𝑨𝒈𝒆𝒏𝒕𝒊𝒄 𝑨𝑰</h3>
+
+<marquee direction="right" scrollamount="5">
+<img src="https://img.shields.io/badge/Generative_AI-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic_AI-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+</marquee>
 
 <h3>𝑫𝒆𝒑𝒍𝒐𝒚𝒎𝒆𝒏𝒕 & 𝑪𝒍𝒐𝒖𝒅</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,vercel,netlify&theme=dark" />
+<marquee direction="right" scrollamount="5">
+<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,cloudflare&theme=dark" />
 <img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+</marquee>
 
 <h3>𝑻𝒐𝒐𝒍𝒔</h3>
 
-<p>
+<marquee direction="right" scrollamount="5">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,npm&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/Antigravity-111827?style=flat-square" />
+</marquee>
 
 <div align="center">
 
-**━━━━━━━━━━ ✦ ━━━━━━━━━━**
+**━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━**
 
 `𝘽𝙐𝙄𝙇𝘿` • `𝙇𝙀𝘼𝙍𝙉` • `𝙄𝙉𝙉𝙊𝙑𝘼𝙏𝙀`
 
