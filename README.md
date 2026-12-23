@@ -160,7 +160,10 @@
 
 ---
 
-
+<p align="center">
+  <img src="tech-stack.svg" alt="Tech stack" width="100%" />
+</p>
+---
 # 𝔾𝕚𝕥ℍ𝕦𝕓 𝕊𝕥𝕒𝕥𝕤 𝕎𝕚𝕥𝕙 𝕄𝕖
 
 <table>
