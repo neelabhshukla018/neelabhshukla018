@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/neelabh-hero.svg" alt="Neelabh Shukla SIR — Full-Stack Developer and Agentic AI Learner" width="100%" />
+<img src="./assets/neelabhshukla018.svg" alt="Neelabh Shukla SIR — Full-Stack Developer and Agentic AI Learner" width="100%" />
 
 <br/>
 
