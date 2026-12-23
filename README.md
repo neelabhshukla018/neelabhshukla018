@@ -24,32 +24,27 @@
 <p align="center">
 
 <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="170"/>
+    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="160"/>
   </a>
 
   <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./rising_star.png" alt="GSSoC Rising Star" width="170"/>
+    <img src="./rising_star.png" alt="GSSoC Rising Star" width="160"/>
   </a>
 
   
 
    <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./role_contributor.png" alt="GSSoC Code Warrior" width="170"/>
+    <img src="./role_contributor.png" alt="GSSoC Code Warrior" width="160"/>
   </a>
 
 
   <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./open.png" alt="GSSoC Code Warrior" width="170"/>
+    <img src="./open.png" alt="GSSoC Code Warrior" width="160"/>
   </a>
   
 
 </p>
 
-<p align="center">
-  <b>𝑮𝑺𝑺𝒐𝑪 '𝟐𝟔 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒐𝒓</b> &nbsp;•&nbsp;
-  <b>𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌</b> &nbsp;•&nbsp;
-  <b>𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒐𝒓</b>
-</p>
 
 
 <br/>
