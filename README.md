@@ -126,12 +126,12 @@
 <br/>
 
 <img
-  src="./GSSoC-2026-Certificate_page-0001.jpg"
+  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
   alt="GSSoC 2026 Certificate"
   width="95%"
 />
 
-**𝑮𝑺𝑺𝒐𝑪 2026 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
+**Letter Of Recommendation(LOR)**
 
 
 </tr>
