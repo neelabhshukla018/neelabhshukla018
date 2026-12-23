@@ -381,7 +381,7 @@
 </a>
 </td>
 <td align="center">
-<a href="https://linkedin.com/in/neelabh-shukla-45b88a2a5">
+<a href="https://www.linkedin.com/in/neelabhshukla018/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 </td>
@@ -393,7 +393,7 @@
 </a>
 </td>
 <td align="center">
-<a href="https://www.instagram.com/satyam_shukla_1845/">
+<a href="https://www.instagram.com/arjun_dream_1845/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 </td>
