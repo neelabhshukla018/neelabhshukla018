@@ -1,4 +1,4 @@
-<img width="1080" height="1080" alt="gssoc-badge-power_contributor" src="https://github.com/user-attachments/assets/bdd7a717-aae6-4d76-ac16-08d3255330e1" />
+
 <div align="center">
 
 <img src="./assets/neelabhshukla018.gif"
