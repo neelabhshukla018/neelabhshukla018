@@ -94,6 +94,52 @@
 
 </div>
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
+  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
+</svg>
+
+<br/>
+
+<img
+  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
+  alt="Smartly Labs Certificate"
+  width="95%"
+/>
+
+**𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
+
+</td>
+<td align="center" valign="top" width="50%">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
+  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
+</svg>
+
+<br/>
+
+<img
+  src="./GSSoC-2026-Certificate_page-0001.jpg"
+  alt="GSSoC 2026 Certificate"
+  width="95%"
+/>
+
+**𝑮𝑺𝑺𝒐𝑪 2026 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
+
+
+</tr>
+</table>
+
+</div>
+
+
 <br/>
 
 
