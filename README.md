@@ -56,103 +56,62 @@
 <tr>
 <td align="center" width="50%" valign="top">
 
-<table>
-<tr>
-<td align="center">
-
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
      alt="Smartly Labs Top 50 AI Track Contributor Certificate"
-     width="100%"/>
+     width="95%"/>
 
-<br/><br/>
+<br/>
 
-<b>𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌</b>
-
-</td>
-</tr>
-</table>
+**𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
 
 </td>
 
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./GSSoC-2026-Certificate_page-0001.jpg"
      alt="GirlScript Summer of Code 2026 Certificate"
-     width="100%"/>
+     width="95%"/>
 
-<br/><br/>
+<br/>
 
-<b>𝑮𝒊𝒓𝒍𝑺𝒄𝒓𝒊𝒑𝒕 𝑺𝒖𝒎𝒎𝒆𝒓 𝒐𝒇 𝑪𝒐𝒅𝒆 — 𝟐𝟎𝟐𝟔</b>
-
-</td>
-</tr>
-</table>
+**𝑮𝒊𝒓𝒍𝑺𝒄𝒓𝒊𝒑𝒕 𝑺𝒖𝒎𝒎𝒆𝒓 𝒐𝒇 𝑪𝒐𝒅𝒆 — 𝟐𝟎𝟐𝟔**
 
 </td>
 </tr>
 
 <tr>
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
      alt="GSSoC 2026 Letter of Recognition"
-     width="100%"/>
+     width="95%"/>
 
-<br/><br/>
+<br/>
 
-<b>𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏</b>
-
-</td>
-</tr>
-</table>
+**𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏**
 
 </td>
 
 <td align="center" width="50%" valign="top">
 
-<table>
-<tr>
-<td align="center">
-
 <img src="./gssoc-31.jpeg"
      alt="GSSoC 2026 Global Rank 31 Achievement"
-     width="100%"/>
+     width="95%"/>
 
-<br/><br/>
+<br/>
+<br/>
 
-<b>𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌 — 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌</b>
-
-<br/><br/>
+<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
 
 <a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
-<img src="https://img.shields.io/badge/VERIFY_ACHIEVEMENT-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white"
-     alt="Verify GSSoC Achievement"/>
+  <img src="https://img.shields.io/badge/VERIFY_CERTIFICATE-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verify GSSoC Certificate"/>
 </a>
 
-<br/><br/>
-
-<i>𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒐𝒓</i>
-
 </td>
 </tr>
 </table>
 
-</td>
-</tr>
-</table>
-
-</div>
-
-
-
+</div> 
 
 
 <br/>
