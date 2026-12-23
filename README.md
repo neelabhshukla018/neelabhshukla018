@@ -90,51 +90,25 @@
 
 **𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏**
 
+</td>
 
 <td align="center" width="50%" valign="top">
 
-<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑯𝒊𝒈𝒉𝒍𝒊𝒈𝒉𝒕𝒔</h3>
+<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
 
-<br/>
-
-<img src="https://img.shields.io/badge/GLOBAL_RANK-31st-C77B9B?style=for-the-badge" alt="31st Global Rank"/>
+<a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
+  <img src="https://img.shields.io/badge/Verify_Certificate-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verify GSSoC Certificate"/>
+</a>
 
 <br/><br/>
 
 **𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌**
 
-*Among 48K+ participants worldwide*
+**𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
 
-<br/>
-
-<img src="https://img.shields.io/badge/RECOGNITION-TOP_50_AI_TRACK-C77B9B?style=for-the-badge" alt="Top 50 AI Track Contributor"/>
-
-<br/><br/>
-
-**𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒐𝒓**
-
-*GSSoC 2026 · Smartly Labs*
-
-<br/>
-
-<img src="https://img.shields.io/badge/SEASON-2026-C77B9B?style=for-the-badge" alt="GSSoC 2026"/>
-
-<br/><br/>
-
-**𝑶𝒑𝒆𝒏 𝑺𝒐𝒖𝒓𝒄𝒆 • 𝑨𝑰 • 𝑪𝒐𝒍𝒍𝒂𝒃𝒐𝒓𝒂𝒕𝒊𝒐𝒏**
-
-<br/><br/>
-
-<a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
-<img src="https://img.shields.io/badge/VERIFY_ACHIEVEMENT-↗-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verify Achievement"/>
-</a>
-
-<br/><br/>
-
-<i>𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒛𝒆𝒅 𝒇𝒐𝒓 𝑨𝑰-𝑭𝒐𝒄𝒖𝒔𝒆𝒅 𝑶𝒑𝒆𝒏 𝑺𝒐𝒖𝒓𝒄𝒆 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒊𝒐𝒏𝒔</i>
+*Among 48K+ participants*
 
 </td>
-
 </tr>
 </table>
 
