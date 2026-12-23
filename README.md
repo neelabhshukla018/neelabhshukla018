@@ -159,7 +159,7 @@
 </div>
 
 ---
-# Tech Stack
+# 𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜
 ---
 <p align="center">
   <img src="tech-stack.svg" alt="Tech stack" width="100%" />
