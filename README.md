@@ -7,59 +7,42 @@
 
 <br/>
 
-
-</div>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=25&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=750&height=60&lines=Building+Modern+Web+Applications;Exploring+Agentic+AI+%26+LLMs;Designing+Scalable+Full-Stack+Systems;Learning+DSA+%26+System+Design;Turning+Ideas+Into+Products" alt="Animated typing text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=25&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=750&height=60&lines=Building+Modern+Web+Applications;Exploring+Agentic+AI+%26+LLMs;Designing+Scalable+Full-Stack+Systems;Learning+DSA+%26+System+Design;Turning+Ideas+Into+Products"
+     alt="Animated typing text"/>
 
 </div>
 
 ---
 
-<h2 align="center">𝑮𝑺𝑺𝒐𝑪 '𝟐𝟔 — 𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍𝑹𝒂𝒏𝒌 𝑨𝒎𝒐𝒏𝒈 𝟒𝟖𝑲+ 𝑷𝒂𝒓𝒕𝒊𝒄𝒊𝒑𝒂𝒏𝒕𝒔</h2>
+<h2 align="center">𝑮𝑺𝑺𝒐𝑪 '𝟐𝟔 — 𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌 𝑨𝒎𝒐𝒏𝒈 𝟒𝟖𝑲+ 𝑷𝒂𝒓𝒕𝒊𝒄𝒊𝒑𝒂𝒏𝒕𝒔</h2>
 
-
-<p align="center">
+<div align="center">
 
 <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="160"/>
-  </a>
+<img src="./gssoc-badge-power_contributor.png" width="145" alt="GSSoC Power Contributor"/>
+</a>
+&nbsp;
+<a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
+<img src="./rising_star.png" width="145" alt="GSSoC Rising Star"/>
+</a>
+&nbsp;
+<a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
+<img src="./role_contributor.png" width="145" alt="GSSoC Contributor"/>
+</a>
+&nbsp;
+<a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
+<img src="./open.png" width="145" alt="GSSoC Open Source Badge"/>
+</a>
 
-  <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./rising_star.png" alt="GSSoC Rising Star" width="160"/>
-  </a>
-
-  
-
-   <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./role_contributor.png" alt="GSSoC Code Warrior" width="160"/>
-  </a>
-
-
-  <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./open.png" alt="GSSoC Code Warrior" width="160"/>
-  </a>
-  
-
-</p>
-
-
+</div>
 
 <br/>
-
-
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
      alt="Smartly Labs Top 50 AI Track Contributor Certificate"
@@ -70,16 +53,8 @@
 <b>𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌</b>
 
 </td>
-</tr>
-</table>
-
-</td>
 
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./GSSoC-2026-Certificate_page-0001.jpg"
      alt="GirlScript Summer of Code 2026 Certificate"
@@ -91,17 +66,9 @@
 
 </td>
 </tr>
-</table>
-
-</td>
-</tr>
 
 <tr>
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
      alt="GSSoC 2026 Letter of Recognition"
@@ -112,16 +79,8 @@
 <b>𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏</b>
 
 </td>
-</tr>
-</table>
-
-</td>
 
 <td align="center" width="50%" valign="top">
-
-<table>
-<tr>
-<td align="center">
 
 <img src="./gssoc-31.jpeg"
      alt="GSSoC 2026 Global Rank 31 Achievement"
@@ -146,74 +105,80 @@
 </tr>
 </table>
 
-</td>
-</tr>
-</table>
-
 </div>
 
+---
 
-
-
-
-<br/>
-
-
-
-
-
-#  𝔸𝕓𝕠𝕦𝕥 𝕄𝕖
+<h2 align="center">𝔸𝕓𝕠𝕦𝕥 𝕄𝕖</h2>
 
 <div align="center">
 
 <table>
 <tr>
-<!-- LEFT CARD: DEVELOPER PROFILE -->
-<td width="50%" valign="middle">
+<td width="58%" valign="top">
 
-### `> 𝙙𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧.𝙘𝙤𝙣𝙛𝙞𝙜`
+### `> developer.config`
 
 ```yaml
-𝒏𝒂𝒎𝒆: 𝑵𝒆𝒆𝒍𝒂𝒃𝒉 𝑺𝒉𝒖𝒌𝒍𝒂
-𝒕𝒊𝒕𝒍𝒆: 𝑭𝒖𝒍𝒍-𝑺𝒕𝒂𝒄𝒌 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒆𝒓
-𝒇𝒐𝒄𝒖𝒔: 𝑩𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝑺𝒄𝒂𝒍𝒂𝒃𝒍𝒆 𝑾𝒆𝒃 𝑨𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔
+name: Neelabh Shukla
+role: Full-Stack Developer
+education: B.Tech CSE
+university: Shri Ramswaroop Memorial University
 
-𝕖𝕩𝕡𝕖𝕣𝕥𝕚𝕤𝕖:
-  𝒇𝒓𝒐𝒏𝒕𝒆𝒏𝒅: 𝑹𝒆𝒂𝒄𝒕, 𝑵𝒆𝒙𝒕.𝒋𝒔, 𝑻𝒂𝒊𝒍𝒘𝒊𝒏𝒅-𝑪𝑺𝑺
-  𝒃𝒂𝒄𝒌𝒆𝒏𝒅: 𝑵𝒐𝒅𝒆.𝒋𝒔, 𝑬𝒙𝒑𝒓𝒆𝒔𝒔.𝒋𝒔, 𝑹𝑬𝑺𝑻 𝑨𝑷𝑰𝒔
-  𝒅𝒂𝒕𝒂𝒃𝒂𝒔𝒆𝒔: 𝑴𝒐𝒏𝒈𝒐𝑫𝑩, 𝑷𝒐𝒔𝒕𝒈𝒓𝒆𝑺𝑸𝑳, 𝑴𝒚𝑺𝑸𝑳
+focus:
+  - Full-Stack Development
+  - AI & Agentic AI
+  - Scalable Web Applications
+  - Backend Engineering
 
-𝕖𝕩𝕡𝕝𝕠𝕣𝕚𝕟𝕘:
-  - 𝑨𝒈𝒆𝒏𝒕𝒊𝒄 𝑨𝑰 & 𝑳𝑳𝑴 𝑨𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔
-  - 𝑨𝒅𝒗𝒂𝒏𝒄𝒆𝒅 𝑭𝒖𝒍𝒍-𝑺𝒕𝒂𝒄𝒌 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓𝒊𝒏𝒈
-  - 𝑺𝒚𝒔𝒕𝒆𝒎 𝑫𝒆𝒔𝒊𝒈𝒏 (𝑳𝑳𝑫 & 𝑯𝑳𝑫)
-  - 𝑫𝒆𝒗𝑶𝒑𝒔 & 𝑪𝒍𝒐𝒖𝒅 𝑰𝒏𝒇𝒓𝒂𝒔𝒕𝒓𝒖𝒄𝒕𝒖𝒓𝒆
-  - 𝑫𝒂𝒕𝒂 𝑺𝒕𝒓𝒖𝒄𝒕𝒖𝒓𝒆𝒔 & 𝑨𝒍𝒈𝒐𝒓𝒊𝒕𝒉𝒎𝒔 𝒊𝒏 𝑱𝒂𝒗𝒂
+tech_stack:
+  frontend:
+    - React
+    - Next.js
+    - TypeScript
+    - Tailwind CSS
 
-𝕖𝕕𝕦𝕔𝕒𝕥𝕚𝕠𝕟:
-  𝒅𝒆𝒈𝒓𝒆𝒆: 𝑩.𝑻𝒆𝒄𝒉 𝑪𝒐𝒎𝒑𝒖𝒕𝒆𝒓 𝑺𝒄𝒊𝒆𝒏𝒄𝒆 & 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓𝒊𝒏𝒈
-  𝒚𝒆𝒂𝒓: 𝑪𝒖𝒓𝒓𝒆𝒏𝒕𝒍𝒚 𝑰𝒏 (3𝒓𝒅) 𝒀𝒆𝒂𝒓
-  𝒖𝒏𝒊𝒗𝒆𝒓𝒔𝒊𝒕𝒚: 𝑺𝒉𝒓𝒊 𝑹𝒂𝒎𝒔𝒘𝒂𝒓𝒐𝒐𝒑 𝑴𝒆𝒎𝒐𝒓𝒊𝒂𝒍 𝑼𝒏𝒊𝒗𝒆𝒓𝒔𝒊𝒕𝒚
+  backend:
+    - Node.js
+    - Express.js
+    - FastAPI
+    - REST APIs
 
-𝙢𝙞𝙣𝙙𝙨𝙚𝙩: 𝘽𝙪𝙞𝙡𝙙. 𝙎𝙤𝙡𝙫𝙚. 𝙄𝙣𝙣𝙤𝙫𝙖𝙩𝙚.
+  databases:
+    - MongoDB
+    - PostgreSQL
+    - MySQL
+
+currently_exploring:
+  - AI Agents & LLM Applications
+  - System Design (LLD & HLD)
+  - DevOps & Cloud Infrastructure
+  - Data Structures & Algorithms
+
+mindset: Build. Solve. Innovate.
 ```
 
 </td>
 
-<!-- RIGHT CARD: HACKER ANIMATION -->
-<td width="45%" valign="middle" align="center">
+<td width="42%" align="center" valign="middle">
 
-### `> 𝙨𝙮𝙨𝙩𝙚𝙢.𝙤𝙣𝙡𝙞𝙣𝙚`
+### `> system.online`
 
-<img
-  src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
-  width="100%"
-  alt="Animated developer coding at a computer"
-/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+     width="100%"
+     alt="Developer coding animation"/>
 
-**`01000010 01010101 01001001 01010100 010010101`**
+<br/>
 
-`𝑨𝑪𝑪𝑬𝑺𝑺 𝑮𝑹𝑨𝑵𝑻𝑬𝑫 ✓`
+**`01000010 01010101 01001001 01001100 01000100`**
+
+<br/>
+
+`ACCESS GRANTED ✓`
+
+<br/>
+
+*Turning ideas into working products.*
 
 </td>
 </tr>
@@ -223,9 +188,7 @@
 
 ---
 
-
-
-#  𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜
+<h2 align="center">𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜 & 𝕋𝕠𝕠𝕝𝕤</h2>
 
 <div align="center">
 
@@ -233,44 +196,17 @@
 <tr>
 <td align="center" width="50%">
 
-##  𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔
+### 𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,c&theme=dark" />
-
-</td>
-<td align="center" width="50%">
-
-## 𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,c,python&theme=dark"/>
 
 </td>
-</tr>
 
-<tr>
 <td align="center" width="50%">
 
-##  𝑩𝒂𝒄𝒌𝒆𝒏𝒅
+### 𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/REST_API-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/JWT-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.IO-111827?style=flat-square&logo=socketdotio&logoColor=white" />
-
-</td>
-<td align="center" width="50%">
-
-##  𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆 & 𝑶𝑹𝑴
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark"/>
 
 </td>
 </tr>
@@ -278,41 +214,73 @@
 <tr>
 <td align="center" width="50%">
 
-##  𝑫𝒆𝒑𝒍𝒐𝒚𝒎𝒆𝒏𝒕 & 𝑪𝒍𝒐𝒖𝒅
+### 𝑩𝒂𝒄𝒌𝒆𝒏𝒅 & 𝑨𝑷𝑰𝒔
 
-<img src="https://skillicons.dev/icons?i=vercel,netlify,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
+<img src="https://img.shields.io/badge/Socket.IO-111827?style=flat-square&logo=socketdotio&logoColor=white"/>
 
 </td>
+
 <td align="center" width="50%">
 
-##  𝑻𝒐𝒐𝒍𝒔
+### 𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆𝒔 & 𝑶𝑹𝑴
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,npm&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 𝑫𝒆𝒗𝑶𝒑𝒔 & 𝑪𝒍𝒐𝒖𝒅
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,netlify&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white"/>
+
+</td>
+
+<td align="center" width="50%">
+
+### 𝑻𝒐𝒐𝒍𝒔 & 𝑰𝑫𝑬𝒔
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,npm&theme=dark"/>
 
 </td>
 </tr>
 </table>
 
-**━━━━━━━━━━ ✦ ━━━━━━━━━━**
+<br/>
 
-`𝘽𝙐𝙄𝙇𝘿` • `𝙇𝙀𝘼𝙍𝙉` • `INNOVATE`
+<img src="https://img.shields.io/badge/AI_&_LLMs-Gemini-8E75B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_&_LLMs-Groq-F55036?style=flat-square"/>
+<img src="https://img.shields.io/badge/Authentication-Clerk-6C47FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?style=flat-square"/>
+
+<br/><br/>
+
+**━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━**
+
+`BUILD` &nbsp;•&nbsp; `LEARN` &nbsp;•&nbsp; `INNOVATE`
 
 </div>
 
-
 ---
 
-
-
-
-
-
-
-# ℂ𝕦𝕣𝕣𝕖𝕟𝕥𝕝𝕪 𝕃𝕖𝕒𝕣𝕟𝕚𝕟𝕘
+<h2 align="center">𝕮𝖚𝖗𝖗𝖊𝖓𝖙𝖑𝖞 𝕷𝖊𝖆𝖗𝖓𝖎𝖓𝖌</h2>
 
 <div align="center">
 
@@ -320,38 +288,39 @@
 <tr>
 <td align="center" width="50%">
 
-##  𝘼𝙜𝙚𝙣𝙩𝙞𝙘 𝘼𝙄
+### 𝑨𝒈𝒆𝒏𝒕𝒊𝒄 𝑨𝑰
 
 `AI Agents` · `LLM Applications`
 
 `AI Workflows` · `Tool Calling`
 
 </td>
+
 <td align="center" width="50%">
 
-## 𝘼𝙙𝙫𝙖𝙣𝙘𝙚𝙙 𝙁𝙪𝙡𝙡-𝙎𝙩𝙖𝙘𝙠 
+### 𝑨𝒅𝒗𝒂𝒏𝒄𝒆𝒅 𝑭𝒖𝒍𝒍-𝑺𝒕𝒂𝒄𝒌
 
-
-`Frontend & Backend` · `REST-APIs`
+`Frontend & Backend` · `REST APIs`
 
 `Authentication` · `System Integration`
 
-
 </td>
 </tr>
+
 <tr>
 <td align="center" width="50%">
 
-##  𝘿𝙚𝙫𝙊𝙥𝙨 & 𝘾𝙡𝙤𝙪𝙙
+### 𝑫𝒆𝒗𝑶𝒑𝒔 & 𝑪𝒍𝒐𝒖𝒅
 
 `Docker` · `CI/CD`
 
 `AWS` · `Cloud Deployment`
 
 </td>
+
 <td align="center" width="50%">
 
-## 𝙎𝙮𝙨𝙩𝙚𝙢 𝘿𝙚𝙨𝙞𝙜𝙣
+### 𝑺𝒚𝒔𝒕𝒆𝒎 𝑫𝒆𝒔𝒊𝒈𝒏
 
 `LLD` · `HLD`
 
@@ -359,113 +328,104 @@
 
 </td>
 </tr>
-<tr>
-<td align="center" width="50%" colspan="2">
-
-
-
-</td>
-</tr>
 </table>
 
 </div>
 
-
 ---
 
-
-# 𝕃𝕖𝕖𝕥ℂ𝕠𝕕𝕖
+<h2 align="center">𝕃𝕖𝕖𝕥ℂ𝕠𝕕𝕖 𝕁𝕠𝕦𝕣𝕟𝕖𝕪</h2>
 
 <div align="center">
 
-  <a href="https://leetcode.com/u/neelabhshukla018/">
-    <img
-      src="https://leetcard.jacoblin.cool/neelabhshukla018?theme=dark&font=Kreon&ext=activity"
-      width="510"
-      alt="LeetCode Statistics"
-    />
-  </a>
+<a href="https://leetcode.com/u/neelabhshukla018/">
+<img src="https://leetcard.jacoblin.cool/neelabhshukla018?theme=dark&font=Kreon&ext=activity"
+     width="510"
+     alt="Neelabh Shukla LeetCode Statistics"/>
+</a>
 
-  <br/><br/>
+<br/><br/>
 
-  <a href="https://leetcode.com/u/neelabhshukla018/">
-    <img
-      src="https://img.shields.io/badge/VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-      alt="View LeetCode Profile"
-    />
-  </a>
+<a href="https://leetcode.com/u/neelabhshukla018/">
+<img src="https://img.shields.io/badge/VISIT_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+     alt="Visit LeetCode Profile"/>
+</a>
 
 </div>
 
 ---
 
+<h2 align="center">𝔾𝕚𝕥ℍ𝕦𝕓 𝕊𝕥𝕒𝕥𝕤</h2>
 
-# 𝔾𝕚𝕥ℍ𝕦𝕓 𝕊𝕥𝕒𝕥𝕤 𝕎𝕚𝕥𝕙 𝕄𝕖
-
-<table>
-<tr>
-<td width="75%" align="center" valign="middle">
+<div align="center">
 
 <a href="https://github.com/neelabhshukla018">
-  <img src="https://streak-stats.demolab.com?user=neelabhshukla018&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak Stats"/>
+<img src="https://streak-stats.demolab.com?user=neelabhshukla018&theme=tokyonight&hide_border=true"
+     width="75%"
+     alt="GitHub Contribution Streak"/>
 </a>
 
-</td>
-<td width="75%" align="center" valign="middle">
+<br/><br/>
 
-##  𝘾𝙤𝙣𝙣𝙚𝙘𝙩 𝙒𝙞𝙩𝙝 𝙈𝙚
+<a href="https://github.com/neelabhshukla018">
+<img src="https://github-readme-stats.vercel.app/api?username=neelabhshukla018&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+     width="75%"
+     alt="GitHub Statistics"/>
+</a>
 
-<table>
-<tr>
-<td align="center">
+</div>
+
+---
+
+<h2 align="center">𝕮𝖔𝖓𝖓𝖊𝖈𝖙 𝖂𝖎𝖙𝖍 𝕸𝖊</h2>
+
+<div align="center">
+
 <a href="https://github.com/neelabhshukla018">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-</td>
-<td align="center">
+&nbsp;
 <a href="https://linkedin.com/in/neelabh-shukla-45b88a2a5">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-</td>
-</tr>
-<tr>
-<td align="center">
+&nbsp;
 <a href="https://neel-xdev-ipu2.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-</td>
-<td align="center">
+&nbsp;
 <a href="https://www.instagram.com/satyam_shukla_1845/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-</td>
-</tr>
-</table>
 
-</td>
-</tr>
-</table>
+<br/><br/>
+
+<a href="mailto:neelabhshukla79@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-C77B9B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+</div>
 
 ---
 
-
 <div align="center">
 
-### *"𝙄𝙛 𝙩𝙝𝙚𝙧𝙚 𝙞𝙨 1% 𝘾𝙝𝙖𝙣𝙘𝙚 𝙎𝙤𝙢𝙚𝙩𝙞𝙢𝙚𝙨 𝙩𝙝𝙖𝙩 𝙘𝙝𝙖𝙣𝙘𝙚 𝙞𝙨 𝙜𝙤𝙤𝙙 𝙚𝙣𝙤𝙪𝙜𝙝𝙩 𝙩𝙤 𝙖𝙘𝙝𝙚𝙞𝙫𝙚""*
+### 𝑩𝒖𝒊𝒍𝒅. 𝑳𝒆𝒂𝒓𝒏. 𝑹𝒆𝒑𝒆𝒂𝒕.
+
+*"If there is a 1% chance, sometimes that chance is good enough to achieve."*
 
 <br/>
 
+<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif"
+     width="130"
+     alt="Thank you animation"/>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="140" alt="Thank you GIF"/>
+<img src="https://komarev.com/ghpvc/?username=neelabhshukla018&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"
+     alt="Profile Views"/>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=neelabhshukla018&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile visitor counter"/>
-
-### ⭐ 𝕿𝖍𝖆𝖓𝖐𝖘 𝖋𝖔𝖗 𝖛𝖎𝖘𝖎𝖙𝖎𝖓𝖌 𝖒𝖞 𝖕𝖗𝖔𝖋𝖎𝖑𝖊
-
-</div>
+**𝕿𝖍𝖆𝖓𝖐𝖘 𝖋𝖔𝖗 𝖛𝖎𝖘𝖎𝖙𝖎𝖓𝖌 𝖒𝖞 𝖕𝖗𝖔𝖋𝖎𝖑𝖊**
 
 </div>
