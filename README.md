@@ -100,21 +100,6 @@
 <tr>
 <td align="center" valign="top" width="50%">
 
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="75" viewBox="0 0 20 75">
-  <path d="M10 0 V75" stroke="#C77B9B" stroke-width="2" stroke-dasharray="4 3"/>
-  <circle cx="10" cy="10" r="5" fill="#C77B9B"/>
-</svg>
-
-<br/>
-
-<img
-  src="./gssoc-31.jpeg"
-  alt="Smartly Labs Certificate"
-  width="95%"
-/>
-
-**Proof of Certification**
-
 </td>
 <td align="center" valign="top" width="50%">
 
