@@ -24,7 +24,7 @@
 <p align="center">
 
 <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
-    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="150"/>
+    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="180"/>
   </a>
 
   <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
