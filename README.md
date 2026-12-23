@@ -48,11 +48,10 @@
 <br/>
 
 
+
 <div align="center">
 
 <h2>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕𝒔 & 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔 ✦</h2>
-
-<br/>
 
 <table>
 <tr>
@@ -60,21 +59,15 @@
 
 **𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 — 𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
 
-<br/>
-
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
      alt="Smartly Labs Top 50 AI Track Contributor Certificate"
-     width="95%"/>
-
-<br/><br/>
+     width="100%"/>
 
 **𝑮𝒊𝒓𝒍𝑺𝒄𝒓𝒊𝒑𝒕 𝑺𝒖𝒎𝒎𝒆𝒓 𝒐𝒇 𝑪𝒐𝒅𝒆 — 𝟐𝟎𝟐𝟔**
 
-<br/>
-
 <img src="./GSSoC-2026-Certificate_page-0001.jpg"
      alt="GirlScript Summer of Code 2026 Certificate"
-     width="95%"/>
+     width="100%"/>
 
 </td>
 
@@ -82,13 +75,9 @@
 
 **𝑳𝒆𝒕𝒕𝒆𝒓 𝒐𝒇 𝑹𝒆𝒄𝒐𝒈𝒏𝒊𝒕𝒊𝒐𝒏**
 
-<br/>
-
 <img src="./GSSoC-2026-Top-50-AI-Track-Contributor-Letter-of-Recognition_page-0001.jpg"
      alt="GSSoC 2026 Letter of Recognition"
-     width="95%"/>
-
-<br/><br/><br/>
+     width="100%"/>
 
 <h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏 ✦</h3>
 
