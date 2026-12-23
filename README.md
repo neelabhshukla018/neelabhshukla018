@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="./assets/neelabh-avatar.svg" alt="Neelabh Shukla's photo assembling square by square" width="260" />
+<img src="./assets/neelabh'sLinkedin.png" alt="Neelabh Shukla's photo assembling square by square" width="260" />
 
 <br/>
 
