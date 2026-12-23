@@ -1,8 +1,14 @@
+
 <div align="center">
 
-<img src="./assets/neelabhshukla018.svg" alt="Neelabh Shukla SIR — Full-Stack Developer and Agentic AI Learner" width="100%" />
+<img src="./assets/neelabhshukla018.gif"
+     alt="Neelabh Shukla — Full-Stack Developer and Agentic AI Learner"
+     width="100%" />
 
 <br/>
+
+</div>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Exploring+Agentic+AI+%26+LLMs;Designing+Scalable+Full-Stack+Systems;Learning+DSA+%26+System+Design;Turning+Ideas+Into+Products" alt="Animated typing text"/>
 
