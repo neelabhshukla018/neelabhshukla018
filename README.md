@@ -63,7 +63,7 @@
 <br/>
 
 <img
-  src="./gssoc.png"
+  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
   alt="Smartly Labs Certificate"
   width="95%"
 />
