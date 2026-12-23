@@ -161,82 +161,58 @@
 ---
 
 
+<h2 align="center">𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜</h2>
 
-#  𝕋𝕖𝕔𝕙 𝕊𝕥𝕒𝕔𝕜
+<h3>𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,c&theme=dark" />
+</p>
+
+<h3>𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" />
+</p>
+
+<h3>𝑩𝒂𝒄𝒌𝒆𝒏𝒅</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/REST%20API-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+<h3>𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆 & 𝑶𝑹𝑴</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" />
+<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
+</p>
+
+<h3>𝑫𝒆𝒑𝒍𝒐𝒚𝒎𝒆𝒏𝒕 & 𝑪𝒍𝒐𝒖𝒅</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,vercel,netlify&theme=dark" />
+<img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" />
+</p>
+
+<h3>𝑻𝒐𝒐𝒍𝒔</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,npm&theme=dark" />
+</p>
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-##  𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔
-
-<img src="https://skillicons.dev/icons?i=java,js,ts,c&theme=dark" />
-
-</td>
-<td align="center" width="50%">
-
-## 𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-##  𝑩𝒂𝒄𝒌𝒆𝒏𝒅
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/REST_API-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/JWT-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.IO-111827?style=flat-square&logo=socketdotio&logoColor=white" />
-
-</td>
-<td align="center" width="50%">
-
-##  𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆 & 𝑶𝑹𝑴
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-##  𝑫𝒆𝒑𝒍𝒐𝒚𝒎𝒆𝒏𝒕 & 𝑪𝒍𝒐𝒖𝒅
-
-<img src="https://skillicons.dev/icons?i=vercel,netlify,aws&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" />
-
-</td>
-<td align="center" width="50%">
-
-##  𝑻𝒐𝒐𝒍𝒔
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,npm&theme=dark" />
-
-</td>
-</tr>
-</table>
-
 **━━━━━━━━━━ ✦ ━━━━━━━━━━**
 
-`𝘽𝙐𝙄𝙇𝘿` • `𝙇𝙀𝘼𝙍𝙉` • `INNOVATE`
+`𝘽𝙐𝙄𝙇𝘿` • `𝙇𝙀𝘼𝙍𝙉` • `𝙄𝙉𝙉𝙊𝙑𝘼𝙏𝙀`
 
 </div>
 
