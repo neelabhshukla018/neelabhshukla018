@@ -92,13 +92,13 @@
 
 </td>
 
-<td align="center" width="50%" valign="top">
+<td align="center" width="50%" valign="10%">
 
 <img src="./gssoc-31.jpeg"
      alt="GSSoC 2026 Global Rank 31 Achievement"
      width="95%"/>
 
-<br/>
+
 <br/>
 
 <h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
