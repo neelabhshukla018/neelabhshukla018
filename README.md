@@ -1,4 +1,4 @@
-
+<img width="1080" height="1080" alt="gssoc-badge-power_contributor" src="https://github.com/user-attachments/assets/bdd7a717-aae6-4d76-ac16-08d3255330e1" />
 <div align="center">
 
 <img src="./assets/neelabhshukla018.gif"
@@ -23,9 +23,15 @@
 
 <p align="center">
 
+<a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
+    <img src="./gssoc-badge-power_contributor.png" alt="GSSoC Rising Star" width="150"/>
+  </a>
+
   <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
     <img src="./rising_star.png" alt="GSSoC Rising Star" width="150"/>
   </a>
+
+  
 
    <a href="https://gssoc.girlscript.org/profile/5188220f-4722-40d3-bc88-6f8492cff615">
     <img src="./role_contributor.png" alt="GSSoC Code Warrior" width="150"/>
