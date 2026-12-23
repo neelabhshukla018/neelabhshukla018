@@ -98,17 +98,8 @@
      alt="GSSoC 2026 Global Rank 31 Achievement"
      width="95%"/>
 
-<br/><br/>
-
-<h3>✦ 𝑨𝒄𝒉𝒊𝒆𝒗𝒆𝒎𝒆𝒏𝒕 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏</h3>
-
-**𝟑𝟏ˢᵗ 𝑮𝒍𝒐𝒃𝒂𝒍 𝑹𝒂𝒏𝒌**
-
-**𝑻𝒐𝒑 𝟓𝟎 𝑨𝑰 𝑻𝒓𝒂𝒄𝒌**
-
-*Among 48K+ participants*
-
-<br/><br/>
+<br/>
+<br/>
 
 <a href="https://gssoc.girlscript.org/verify/GSSOC26-AIT-31-FUWC">
   <img src="https://img.shields.io/badge/VERIFY_CERTIFICATE-GSSoC_2026-C77B9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verify GSSoC Certificate"/>
