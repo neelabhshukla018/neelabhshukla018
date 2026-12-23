@@ -108,12 +108,12 @@
 <br/>
 
 <img
-  src="./GSSoC-2026-Top-50-AI-Track-Contributor-Certificate_page-0001.jpg"
+  src="./gssoc-31.jpeg"
   alt="Smartly Labs Certificate"
   width="95%"
 />
 
-**𝑺𝒎𝒂𝒓𝒕𝒍𝒚 𝑳𝒂𝒃𝒔 𝑪𝒆𝒓𝒕𝒊𝒇𝒊𝒄𝒂𝒕𝒆**
+**Proof of Certification**
 
 </td>
 <td align="center" valign="top" width="50%">
