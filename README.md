@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="./assets/neelabhshukla018.gif"
-     alt="Neelabh Shukla — Full-Stack Developer and Agentic AI "
+     alt="Neelabh Shukla : Full-Stack Developer and Agentic AI "
      width="100%" />
 
 <br/>
